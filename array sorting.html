@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Click the buttons to sort the array in ascending and descending order also reverse it.</p>
+    <button onclick="descending()">Descending Order</button>
+    <button onclick="ascending()">Ascending Order</button>
+    <button onclick="reverse()">Reverse Order</button>
+    <p id="result"></p>
+
+    <script>
+        let points = [27, 11, 8, 24, 25, 4, 37, 11, 44, 39]
+        document.getElementById('result').innerHTML = points;
+        function reverse(){
+            ponts.reverse();
+            document.getElementById('result').innerHTML = ponts;
+        }
+
+        function ascending(){
+            points.sort(function(a, b){return a-b});
+            document.getElementById('result').innerHTML = points;
+        }
+
+        function descending(){
+             points.sort(function(a, b){return b-a});
+            document.getElementById('result').innerHTML = points;
+        }
+    </script>
+</body>
+</html>
